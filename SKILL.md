@@ -7,6 +7,21 @@ description: Use this when designing or building any UI for the team (screens, c
 
 The team's shared UI library. Use it whenever you design, build, or review an interface, so every screen looks like it came from the same team.
 
+## 0. Work out the user's taste first
+
+Before designing, figure out what kind of UI the user wants and what taste to follow. Use this order:
+
+1. **The request itself.** If the user says what type of UI it is or describes a style (audience, vibe, colors, references), use that.
+2. **Ask.** If the request gives no context about the type of UI, ask the user a short taste question before designing. Cover:
+   - Who it's for: family or kids, teens, or adults.
+   - The vibe they want (see the audience table below).
+   - Any colors, references, or sites they like.
+   Then pick the closest match from the team's sources in [references/libraries.md](references/libraries.md) and design toward that.
+3. **Fall back to the session.** If the user doesn't answer the taste question, use any preferences mentioned earlier in the session where this skill was called.
+4. **Fall back to the team defaults.** If neither the request nor the session gives any taste, use the team's rules in this skill.
+
+Whatever the source, never use a playful, colorful style.
+
 ## 1. Set the vibe from the audience
 
 | Audience | Vibe |
@@ -16,7 +31,7 @@ The team's shared UI library. Use it whenever you design, build, or review an in
 | Adult products | Clean and minimal, or dark and polished |
 
 - Never use a playful, colorful style.
-- If the audience isn't clear, ask before designing.
+- If the audience isn't clear, follow section 0.
 
 ## 2. Core style rules (all audiences)
 

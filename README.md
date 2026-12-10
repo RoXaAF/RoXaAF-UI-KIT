@@ -26,6 +26,10 @@ When an agent designs, builds, or reviews a UI, `team-ui-taste` makes sure it:
 3. **Starts from real components.** It looks through our source libraries for a matching component or reference, then adapts it to our brand instead of generating generic UI.
 4. **Checks its work** against a short checklist before finishing.
 
+### When the user gives no context
+
+If someone calls the skill without saying what kind of UI they want, it asks them a short taste question (who it's for, the vibe, any colors or references) and then picks the closest match from the team's sources. If they don't answer, it uses any preferences mentioned earlier in that session, and if there are none, it uses the team's defaults.
+
 The full instructions are in [`SKILL.md`](SKILL.md).
 
 ## Our taste at a glance
