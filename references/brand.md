@@ -2,6 +2,8 @@
 
 Record the team's brand tokens here so every UI uses the same values.
 
+Spacing, radius by size, type scale, and shadow values live in [unslop/tokens.md](unslop/tokens.md). Colors recorded below win over those ramps. If a value here is still "to be added", ask for it instead of inventing one.
+
 ## Colors
 
 | Token | Value | Use |
