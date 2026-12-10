@@ -22,5 +22,7 @@
 ## Style references
 
 - **Apple:** calm, precise, generous spacing.
-- **Notion:** clean, content-first, soft and neutral.
-- **Vercel:** minimal, sharp typography, restrained color.
+- **Notion:** content-first, soft, and neutral.
+- **Vercel:** sharp typography, restrained color, quiet chrome.
+
+Do not use *clean*, *minimal*, *modern*, *sleek*, *premium*, or *playful* as direction words. The adult feel is calm, exact, and content-first.
